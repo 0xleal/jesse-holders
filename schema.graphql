@@ -1,10 +1,10 @@
-type Owner @entity {
+type Owner @entity(immutable: false) {
   id: ID!
   address: Bytes!
   balance: BigInt!
 }
 
-type UserDateBalance @entity {
+type UserDateBalance @entity(immutable: false) {
   id: ID!
   user: Owner!
   date: BigInt!
